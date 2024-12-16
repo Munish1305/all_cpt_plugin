@@ -1,0 +1,38 @@
+=== All CPT PLUGIN ===
+Contributor: 7Span
+Plugin Name: All CPT Plugin
+Description: This Plugin helps you to display all the product of Post Type with search and filteration of product using ajax in your shortcode.
+Version:     1.1.0
+Author:      Munish Developer 7Span
+Author URI:  www.7span.co.in
+Text Domain: All CPT
+
+= Description = 
+* All CPT PLugin: This Plugin helps to display all the post of a particular post type  with search and filteration of product using ajax in your shortcode.
+
+== Installation ==
+
+= Minimum Requirements =
+
+* WordPress 6.3 or greater
+* PHP version 7.4 or greater
+* MySQL version 5.0 or greater
+
+= Recommended Requirements =
+
+* PHP version 8.1 or greater
+* MySQL version 5.6 or greater
+* WordPress Memory limit of 64 MB or greater (128 MB or higher is preferred)
+
+
+= How Plugin Works =
+
+* Activate the Plugin.
+* Go to the WordPress Admin Dashboard > All CPT Plugin
+* In that menu page  you will find a form.
+* In that form you can fill the field according to your requirements.
+* At last click on generate shortcode button to generate Shortcode.
+* Copy that shortcode and paste this shortcode in page using shortcode element.
+* After Doing that the all product list of that post type will be displayed in that page with pagination, search and filteration of product based on its category and subcategory using ajax.
+* You can change the front side according to your Requirements or Design
+* Second Option is that it can also create a widget in Elementor named Post Filter Which you can use to display post with pagination and filteration

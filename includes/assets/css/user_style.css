@@ -1,0 +1,328 @@
+*{
+    list-style-type: none;
+    padding:0px;
+    margin:0px;
+}
+h1,h2,h3,h4,h5,p,li,ul,a{
+    text-decoration: none;
+    margin:0px;
+    padding:0px;
+}
+p{
+    font-size: 18px;
+    padding:0px;
+}
+.MCP_section div{
+    max-width: 100%;
+}
+
+
+.MCP_section{
+    padding:0px;
+    margin:0px;
+    padding: 50px 0px;
+    max-width: 100% !important;
+    display: flex;
+    gap:20px;
+    justify-content: space-between;
+}
+.MCP_section img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position: center;
+}
+
+/* Search Form CSS  Start*/
+
+.MCP_search-form{
+    max-width:100%;
+    margin:0px;
+}
+.MCP_search-form form{
+    width: 100%;
+}
+
+.MCP_search-form input {
+    width: 300px;
+    padding: 15px 20px;
+    font-size:16px;
+    border-radius: 25px;
+    border: 2px solid #003;
+    outline:none;
+}
+
+.MCP_search-form input::placeholder{
+    color:lightslategray !important;
+    font-weight: 700;
+}
+.MCP_search-form input:focus{
+    outline-width: 1px;
+    outline-style: solid;
+}
+/* Search Form CSS End */
+
+/* Post item secion Start */
+.MCP_section .MCP_post-item a{
+    text-decoration: none;
+}
+
+.MCP_product_title{
+    font-size:20px;
+}
+.MCP_section .MCP_post_section{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    max-width:100%;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.MCP_section .MCP_post_block{
+    padding:10px;
+    border:2px solid #000;
+    border-radius: 10px;
+}
+
+.MCP_section.MCP_section .MCP_post_item{
+    display:grid;
+    grid-template-rows: auto auto;
+    gap:15px;
+    height: 100%;
+}
+
+.MCP_section .MCP_post_image {
+    height: 180px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+
+.MCP_section .MCP_post_content{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap:10px;
+    justify-content: space-between;
+}
+.MCP_sectin  .MCP_post_content .MCP_post_title{
+    font-size:20px;
+}
+.MCP_section .MCP_post_content p{
+    margin:0px !important;
+}
+.MCP_section .MCP_post_content .MCP_product_link{
+    outline: none;
+    width:fit-content;
+    display: flex;
+    gap:5px;
+    align-items: center;
+}
+
+.MCP_section .MCP_post_content .MCP_product_link svg{
+    padding-top:3px;
+}
+/* Post Item CSS End */
+
+.MCP_parent_input_field {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.MCP_section .MCP_parent-category {
+	padding-left:10px;
+}
+
+.MCP_section .MCP_parent-category .MCP_filter_menu_toogle_icon svg {
+    width: 14px;
+}
+
+.MCP_section .MCP_child-categories{
+    display: none;
+}
+
+.MCP_section .MCP_col-left{
+    max-width:80%;
+}
+.MCP_section .MCP_child-categories{
+    padding-left:30px;
+}
+.MCP_section .MCP_filter-section{
+    width:300px;
+}
+
+/* Pagination CSS */
+
+.MCP_load_more_post{
+    display: inline-flex;
+    background-color: #000;
+    color:#fff;
+    font-size: 20px;
+    border:1px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 10px 15px;
+    margin-top:20px;
+    cursor: pointer;
+    &:hover{
+        background-color: #fff;
+        border:1px solid #000;
+        color:#000;
+        transition: all 0.1s ease-in-out;
+    }
+    &:hover span{
+        color:#000;
+    }
+}
+
+
+.MCP_section .MCP_pagination {
+    margin-top: 20px;
+}
+
+.MCP_section .MCP_pagination a,
+.MCP_section .MCP_pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    color: #333;
+    text-decoration: none;
+}
+.MCP_pagination .MCP_load_more_post span{
+    display: block;
+    padding: 0px;
+    margin: 0px;
+    border: none;
+    color: #fff;
+    text-decoration: none;
+}
+
+
+.MCP_section .MCP_pagination a:hover  {
+    background-color: #f5f5f5;
+}
+
+.MCP_section .MCP_pagination .current {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+/* Accrodian CSS Start */
+.MCP_pagination h1 {
+    text-align: center;
+    margin: 2rem 0;
+    font-size: 2.5rem;
+  }
+  
+.MCP_pagination span{
+    font-size:16px;
+    }
+  .accordion {
+    width: 90%;
+    max-width: 1000px;
+   
+  }
+  
+  .accordion-item {
+    background-color: #fff;
+    color: #111;
+   
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px 0 rgba(0,0,0,0.25);
+  }
+  
+  .accordion-item-header {
+    padding: 0.5rem 3rem 0.5rem 1rem;
+    min-height: 3.5rem;
+    line-height: 1.25rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+  }
+  
+  .accordion-item-header::after {
+    content: "\002B";
+    font-size: 2rem;
+    position: absolute;
+    right: 1rem;
+
+  }
+  
+  .accordion-item-header.active::after {
+    content: "\2212";
+  }
+  .accordion-item-header .MCP_parent_category_name,
+  .MCP_child-category span{
+    padding-left:5px;
+    margin:0px;
+  }
+  
+  .accordion-item-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+  }
+  
+  .accordion-item-body-content {
+    padding: 1rem;
+    line-height: 1.5rem;
+    border-top: 1px solid;
+    border-image: linear-gradient(to right, transparent, #34495e, transparent) 1;
+  }
+/* Accrodian CSS End */
+
+/* Widget CSS START */
+.loop-grid{
+    display: grid;
+}
+/* Widget CSS END */
+
+@media only screen and (max-width: 1024px) {
+    .MCP_section .MCP_post_section{
+        grid-template-columns: repeat(3,1fr);      
+    }
+}
+@media only screen and (max-width: 768px) {
+    p{
+        font-size: 14px;
+    }
+    .MCP_product_title{
+        font-size:18px;
+    }
+    .MCP_section{
+        gap:20px;
+        flex-wrap: wrap-reverse;
+    }
+    .MCP_section .MCP_post_content {
+        gap: 5px;
+    }
+    .MCP_section .MCP_col-left,
+    .MCP_section .MCP_filter-section{
+        max-width: 100%;
+        width: 100%;
+    }
+    .accordion-item-body-content {
+        padding: 1rem 3rem;
+    }
+
+}
+@media only screen and (max-width: 569px) {
+    .MCP_search-form input {
+        width:220px;
+        margin:auto;
+        
+    }
+    
+    .MCP_section .MCP_post_section{
+        grid-template-columns: repeat(2,1fr);
+        
+    }
+}
+@media only screen and (max-width: 375px) {
+    .MCP_section .MCP_post_section{
+        grid-template-columns: repeat(1, 1fr);
+        
+    }
+}
